@@ -18,3 +18,34 @@ This repository covers the most prominent losses. For each, we provide:
 - **How it works** – the intuition and mechanism.
 - **When to use** – typical applications.
 - **Edge cases & analysis** – pitfalls, numerical considerations, and behavior under extreme conditions.
+
+
+---
+
+## Contributors & Domain Experts
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/mlnjsh">
+        <img src="https://github.com/mlnjsh.png" width="80px;" alt="Milan Amrut Joshi"/><br />
+        <sub><b>Milan Amrut Joshi</b></sub>
+      </a><br />
+      <sub>Project Author</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/tinygrad">
+        <img src="https://github.com/tinygrad.png" width="80px;" alt="George Hotz"/><br />
+        <sub><b>George Hotz</b></sub>
+      </a><br />
+      <sub>tinygrad deep learning framework</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/fastai">
+        <img src="https://github.com/fastai.png" width="80px;" alt="fast.ai"/><br />
+        <sub><b>fast.ai</b></sub>
+      </a><br />
+      <sub>Practical deep learning courses</sub>
+    </td>
+  </tr>
+</table>
